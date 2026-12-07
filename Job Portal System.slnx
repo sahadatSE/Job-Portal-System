@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Business/Business.csproj" />
+  <Project Path="Database/Database.csproj" />
+  <Project Path="Web/Web.csproj" Id="81e18d6a-bbed-4921-82dd-84df6b2f91fa" />
+</Solution>
