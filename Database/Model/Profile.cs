@@ -22,8 +22,18 @@ public class Profile : BaseModel
     public string? Skills { get; set; }
     public string? Experience { get; set; }
     public decimal? ExpectedSalary { get; set; }
+    [Url]
     public string? LinkedIn { get; set; }
+    [Url]   
     public string? Portfolio { get; set; }
+
+    public string? PreferredLocation { get; set; }
+
+    public string? PreferredJobCategory { get; set; }
+
+    public string? PreferredJobType { get; set; }
+
+    public string? PreferredWorkplace { get; set; }
 
 
     [Required]
