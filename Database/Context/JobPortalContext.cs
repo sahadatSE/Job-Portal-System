@@ -25,7 +25,6 @@ namespace Database.Context
         public DbSet<Job> Jobs { get; set; }
         public DbSet<Contact> Contacts { get; set; }
         public DbSet<Company> Companies { get; set; }
-        public DbSet<BaseModel> BaseModels { get; set; }
         public DbSet<Application> Applications { get; set; }
         public DbSet<AIJobMatch> AIJobMatches { get; set; }
         public DbSet<AIApplicantEvaluation> AIApplicantEvaluations { get; set; }
@@ -33,6 +32,9 @@ namespace Database.Context
 
 
         //ViewModels
-        
+        public DbSet<ProfileViewModel> ProfileViewModels { get; set; }
+        public DbSet<CompanyViewModel> CompanyViewModels { get; set; }
+        public DbSet<JobViewModel> JobViewModels { get; set; }  
+
     }
 }

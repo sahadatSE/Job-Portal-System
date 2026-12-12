@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="API/API.csproj" Id="a506e264-a35b-4e21-ad5f-a347fbd51f1c" />
   <Project Path="Business/Business.csproj" />
   <Project Path="Database/Database.csproj" />
   <Project Path="Web/Web.csproj" Id="81e18d6a-bbed-4921-82dd-84df6b2f91fa" />

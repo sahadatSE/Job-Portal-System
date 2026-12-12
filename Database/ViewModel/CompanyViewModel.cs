@@ -16,9 +16,6 @@ public class CompanyViewModel
     public string? LogoPath { get; set; }
 
     public string? Description { get; set; }
-
-    public string? Location { get; set; }
-
     public string? Address { get; set; }
 
     [Url]

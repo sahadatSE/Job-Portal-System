@@ -12,7 +12,7 @@ public class User : BaseModel
     [Required]
     public string UserEmail { get; set; } = string.Empty;
     [Required]
-    public string UserPassword { get; set; } = string.Empty;    
+    public string PasswordHash { get; set; } = string.Empty;    
     public bool IsActive { get; set; }
     public int RoleId { get; set; }
 
